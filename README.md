@@ -3,7 +3,7 @@
 Software engineering at the University of Limerick. Mostly ML and backend stuff.
 
 - 🔨 Lead Engineer @ **Arena Zero**: guardrails for AI coding agents
-- 🤖 Incoming SWE intern @ **Analog** (Jan 2027): Sim2Real for robotics RL
+- 🤖 Incoming SWE intern @ **ADI** (Jan 2027): Sim2Real for robotics RL
 - 💳 Previously ML intern @ **PayPal** (patent pending) and SWE intern @ **Zerve AI**
 - 🏆 NASA Athlone Hackathon: 3rd place 2025, top 10 2026
 
